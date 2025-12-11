@@ -1,0 +1,17 @@
+{
+  "name": "@gaumala/http-pdf-printer",
+  "version": "0.1.0",
+  "description": "HTTP server for generating PDFs from HTML using Puppeteer",
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {},
+  "dependencies": {
+    "@gaumala/utils": "^0.4.0",
+    "node-cron": "^4.2.1",
+    "puppeteer": "^24.17.0",
+    "puppeteer-core": "^24.17.0",
+    "uuid": "^11.1.0"
+  }
+}

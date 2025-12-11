@@ -1,0 +1,9 @@
+{
+  "name": "http-pdf-printer-sample",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@gaumala/http-pdf-printer": "^0.1.0"
+  }
+}
+

@@ -1,0 +1,19 @@
+# Sample directory
+sample/
+
+# Development files
+.git/
+.gitignore
+*.log
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+
